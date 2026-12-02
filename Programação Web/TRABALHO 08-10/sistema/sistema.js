@@ -1,4 +1,4 @@
-// * Importa os serviços Firebase e as operações de sessão e consulta do Firestore.
+// *! Importa os serviços Firebase e as operações de sessão e consulta do Firestore.
 import { auth, db } from "../firebase-config.js";
 import {
   onAuthStateChanged,
@@ -10,19 +10,19 @@ import {
   setDoc,
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-// * Obtém os elementos do painel que serão atualizados ou usados no logout.
+// *! Obtém os elementos do painel que serão atualizados ou usados no logout.
 const welcomeTitle = document.querySelector("#welcome-title");
 const userEmail = document.querySelector("#user-email");
 const logoutButton = document.querySelector("#logout-button");
 
-// * Observa a sessão e impede o acesso ao painel quando não há usuário autenticado.
+// *! Observa a sessão e impede o acesso ao painel quando não há usuário autenticado.
 onAuthStateChanged(auth, async (user) => {
   if (!user) {
     window.location.href = "../login/login.html";
     return;
   }
 
-  // * Busca os dados salvos do usuário e define alternativas para nome e e-mail.
+  // *! Busca os dados salvos do usuário e define alternativas para nome e e-mail.
   const usuarioRef = doc(db, "usuarios", user.uid);
   const usuarioSnapshot = await getDoc(usuarioRef);
   const dadosUsuario = usuarioSnapshot.exists() ? usuarioSnapshot.data() : {};
@@ -30,11 +30,11 @@ onAuthStateChanged(auth, async (user) => {
     dadosUsuario.nome || user.displayName || user.email.split("@")[0];
   const email = user.email || dadosUsuario.email || "";
 
-  // * Exibe as informações da conta no painel.
+  // *! Exibe as informações da conta no painel.
   welcomeTitle.textContent = `Bem-vindo(a), ${nome}`;
   userEmail.textContent = email;
 
-  // * Atualiza os dados do usuário sem substituir outros campos existentes.
+  // *! Atualiza os dados do usuário sem substituir outros campos existentes.
   await setDoc(
     usuarioRef,
     {
@@ -46,13 +46,13 @@ onAuthStateChanged(auth, async (user) => {
   );
 });
 
-// * Encerra a sessão e retorna à página de login.
+// *! Encerra a sessão e retorna à página de login.
 logoutButton.addEventListener("click", async () => {
   try {
     await signOut(auth);
     window.location.href = "../login/login.html";
   } catch (error) {
-    // * Informa a falha ao usuário e registra detalhes técnicos no console.
+    // *! Informa a falha ao usuário e registra detalhes técnicos no console.
     alert("Não foi possível sair da conta.");
     console.error(error);
   }

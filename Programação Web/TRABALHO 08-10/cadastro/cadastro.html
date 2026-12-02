@@ -1,23 +1,23 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <!-- Metadados do documento e estilos compartilhados da aplicação. -->
+    <!-- !Metadados do documento e estilos compartilhados da aplicação -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Criar conta | Área restrita</title>
     <link rel="stylesheet" href="../style.css" />
   </head>
   <body>
-    <!-- Cartão central com a apresentação e os campos de criação da conta. -->
+    <!-- !Cartão central com a apresentação e os campos de criação da conta -->
     <main class="page-shell">
       <section class="auth-card" aria-labelledby="register-title">
-        <!-- Marca decorativa e textos que identificam o propósito da página. -->
+        <!-- !Marca decorativa e textos que identificam o propósito da página -->
         <div class="brand-mark" aria-hidden="true">A</div>
         <p class="eyebrow">Primeiro acesso</p>
         <h1 id="register-title">Crie sua conta</h1>
         <p class="intro">Preencha seus dados para acessar a área restrita.</p>
 
-        <!-- Os campos obrigatórios coletam os dados usados para criar a conta. -->
+        <!-- !Os campos obrigatórios coletam os dados usados para criar a conta -->
         <form id="cadastro-form" class="auth-form">
           <label for="nome">Nome</label>
           <input
@@ -51,13 +51,13 @@
             Criar conta
           </button>
         </form>
-        <!-- Oferece navegação para quem já possui uma conta. -->
+        <!-- !Oferece navegação para quem já possui uma conta. -->
         <p class="form-footer">
           Já possui uma conta? <a href="../login/login.html">Entrar</a>
         </p>
       </section>
     </main>
-    <!-- Módulo que trata o envio do formulário e a integração com o Firebase. -->
+    <!-- !Módulo que trata o envio do formulário e a integração com o Firebase. -->
     <script type="module" src="cadastro.js"></script>
   </body>
 </html>
