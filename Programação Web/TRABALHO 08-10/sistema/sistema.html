@@ -1,34 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-	<!-- Metadados da página e estilos compartilhados do sistema. -->
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Sistema | Área restrita</title>
-	<link rel="stylesheet" href="../style.css">
-</head>
-<body>
-	<!-- Painel que apresenta a sessão autenticada e os dados do usuário. -->
-	<main class="page-shell">
-		<section class="dashboard-card" aria-labelledby="welcome-title">
-			<!-- Barra superior com indicador da área restrita e ação de logout. -->
-			<div class="dashboard-topline">
-				<span class="status-dot" aria-hidden="true"></span>
-				<span>Área restrita</span>
-				<button type="button" id="logout-button" class="button button-logout">Sair</button>
-			</div>
-			<!-- O JavaScript substitui o título e preenche o e-mail da conta. -->
-			<p class="eyebrow">Painel principal</p>
-			<h1 id="welcome-title">Bem-vindo(a)!</h1>
-			<p id="user-email" class="user-email"></p>
-			<div class="access-panel">
-				<!-- Exibe visualmente o estado autenticado da sessão. -->
-				<span class="access-label">Status da sessão</span>
-				<strong>Autenticado</strong>
-			</div>
-		</section>
-	</main>
-	<!-- Módulo que verifica a sessão, carrega os dados e trata o logout. -->
-	<script type="module" src="sistema.js"></script>
-</body>
+  <head>
+    <!-- Metadados da página e estilos compartilhados do sistema. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema | Área restrita</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <!-- Painel que apresenta a sessão autenticada e os dados do usuário. -->
+    <main class="page-shell">
+      <section class="dashboard-card" aria-labelledby="welcome-title">
+        <!-- Barra superior com indicador da área restrita e ação de logout. -->
+        <div class="dashboard-topline">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Área restrita</span>
+          <button type="button" id="logout-button" class="button button-logout">
+            Sair
+          </button>
+        </div>
+        <!-- O JavaScript substitui o título e preenche o e-mail da conta. -->
+        <p class="eyebrow">Painel principal</p>
+        <h1 id="welcome-title">Bem-vindo(a)!</h1>
+        <p id="user-email" class="user-email"></p>
+        <div class="access-panel">
+          <!-- Exibe visualmente o estado autenticado da sessão. -->
+          <span class="access-label">Status da sessão</span>
+          <strong>Autenticado</strong>
+        </div>
+      </section>
+    </main>
+    <!-- Módulo que verifica a sessão, carrega os dados e trata o logout. -->
+    <script type="module" src="sistema.js"></script>
+  </body>
 </html>

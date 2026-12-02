@@ -1,261 +1,264 @@
 /* Define a tipografia e as cores base herdadas pela aplicação. */
 :root {
-	font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-	color: #1d2935;
-	background: #e8f0ed;
-	font-synthesis: none;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #1d2935;
+  background: #e8f0ed;
+  font-synthesis: none;
 }
 
 /* Faz largura e altura incluírem padding e bordas no cálculo do layout. */
 * {
-	box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 /* Ocupa a tela inteira e aplica o fundo em gradiente da página. */
 body {
-	min-width: 320px;
-	min-height: 100vh;
-	margin: 0;
-	background: linear-gradient(135deg, #e8f0ed 0%, #d7e7e2 55%, #f5eee2 100%);
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #e8f0ed 0%, #d7e7e2 55%, #f5eee2 100%);
 }
 
 /* Centraliza vertical e horizontalmente os cartões de cada página. */
 .page-shell {
-	display: grid;
-	min-height: 100vh;
-	place-items: center;
-	padding: 32px 16px;
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 32px 16px;
 }
 
 /* Aparência compartilhada dos cartões de autenticação e do painel. */
 .auth-card,
 .dashboard-card {
-	width: min(100%, 430px);
-	padding: 40px;
-	background: rgba(255, 255, 255, 0.94);
-	border: 1px solid rgba(29, 41, 53, 0.09);
-	border-radius: 18px;
-	box-shadow: 0 20px 55px rgba(47, 76, 69, 0.14);
+  width: min(100%, 430px);
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(29, 41, 53, 0.09);
+  border-radius: 18px;
+  box-shadow: 0 20px 55px rgba(47, 76, 69, 0.14);
 }
 
 /* O painel principal recebe uma largura máxima maior que os formulários. */
 .dashboard-card {
-	width: min(100%, 620px);
+  width: min(100%, 620px);
 }
 
 /* Marca quadrada com a letra da identidade visual. */
 .brand-mark {
-	display: grid;
-	width: 42px;
-	height: 42px;
-	margin-bottom: 28px;
-	place-items: center;
-	color: #fff;
-	font-size: 1.3rem;
-	font-weight: 700;
-	background: #287c6b;
-	border-radius: 12px;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 28px;
+  place-items: center;
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  background: #287c6b;
+  border-radius: 12px;
 }
 
 /* Estilo comum aos subtítulos e rótulos do painel. */
 .eyebrow,
 .access-label {
-	margin: 0 0 8px;
-	color: #287c6b;
-	font-size: 0.76rem;
-	font-weight: 700;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
+  margin: 0 0 8px;
+  color: #287c6b;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
 /* Tipografia responsiva para os títulos principais. */
 h1 {
-	margin: 0;
-	color: #192b38;
-	font-family: Georgia, serif;
-	font-size: clamp(2rem, 7vw, 2.8rem);
-	line-height: 1.05;
+  margin: 0;
+  color: #192b38;
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  line-height: 1.05;
 }
 
 /* Espaçamento e cor dos textos introdutórios. */
 .intro {
-	margin: 14px 0 30px;
-	color: #64727a;
-	line-height: 1.5;
+  margin: 14px 0 30px;
+  color: #64727a;
+  line-height: 1.5;
 }
 
 /* Organiza os campos do formulário com espaçamento uniforme. */
 .auth-form {
-	display: grid;
-	gap: 9px;
+  display: grid;
+  gap: 9px;
 }
 
 /* Aparência dos rótulos associados aos campos. */
 label {
-	margin-top: 8px;
-	color: #344652;
-	font-size: 0.9rem;
-	font-weight: 700;
+  margin-top: 8px;
+  color: #344652;
+  font-size: 0.9rem;
+  font-weight: 700;
 }
 
 /* Estilo base dos campos de entrada. */
 input {
-	width: 100%;
-	padding: 13px 14px;
-	color: #1d2935;
-	font: inherit;
-	background: #f8faf9;
-	border: 1px solid #cddbd6;
-	border-radius: 9px;
-	outline: none;
+  width: 100%;
+  padding: 13px 14px;
+  color: #1d2935;
+  font: inherit;
+  background: #f8faf9;
+  border: 1px solid #cddbd6;
+  border-radius: 9px;
+  outline: none;
 }
 
 /* Indica visualmente qual campo está em foco. */
 input:focus {
-	border-color: #287c6b;
-	box-shadow: 0 0 0 3px rgba(40, 124, 107, 0.14);
+  border-color: #287c6b;
+  box-shadow: 0 0 0 3px rgba(40, 124, 107, 0.14);
 }
 
 /* Estilo e transições compartilhados por todos os botões. */
 .button {
-	width: 100%;
-	padding: 13px 16px;
-	border: 0;
-	border-radius: 9px;
-	cursor: pointer;
-	font: inherit;
-	font-weight: 700;
-	transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+  width: 100%;
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 9px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background 160ms ease;
 }
 
 /* Eleva sutilmente o botão quando o cursor passa sobre ele. */
 .button:hover {
-	transform: translateY(-1px);
+  transform: translateY(-1px);
 }
 
 /* Destaque do botão principal dos formulários. */
 .button-primary {
-	margin-top: 18px;
-	color: #fff;
-	background: #287c6b;
-	box-shadow: 0 8px 16px rgba(40, 124, 107, 0.2);
+  margin-top: 18px;
+  color: #fff;
+  background: #287c6b;
+  box-shadow: 0 8px 16px rgba(40, 124, 107, 0.2);
 }
 
 /* Altera o tom do botão principal durante o hover. */
 .button-primary:hover {
-	background: #216b5b;
+  background: #216b5b;
 }
 
 /* Aparência alternativa do botão de login com Google. */
 .button-google {
-	color: #344652;
-	background: #fff;
-	border: 1px solid #cddbd6;
+  color: #344652;
+  background: #fff;
+  border: 1px solid #cddbd6;
 }
 
 /* Feedback visual ao passar o cursor no botão do Google. */
 .button-google:hover {
-	background: #f4f8f6;
+  background: #f4f8f6;
 }
 
 /* Organiza o separador textual entre as opções de login. */
 .divider {
-	display: flex;
-	align-items: center;
-	gap: 12px;
-	margin: 24px 0 16px;
-	color: #8a9899;
-	font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 16px;
+  color: #8a9899;
+  font-size: 0.8rem;
 }
 
 /* Desenha as linhas decorativas ao redor do texto do separador. */
 .divider::before,
 .divider::after {
-	flex: 1;
-	height: 1px;
-	content: "";
-	background: #d9e3df;
+  flex: 1;
+  height: 1px;
+  content: "";
+  background: #d9e3df;
 }
 
 /* Centraliza e formata os textos de navegação abaixo dos formulários. */
 .form-footer {
-	margin: 26px 0 0;
-	color: #64727a;
-	font-size: 0.9rem;
-	text-align: center;
+  margin: 26px 0 0;
+  color: #64727a;
+  font-size: 0.9rem;
+  text-align: center;
 }
 
 /* Define cor e peso dos links da aplicação. */
 a {
-	color: #287c6b;
-	font-weight: 700;
-	text-decoration: none;
+  color: #287c6b;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 /* Sublinha os links ao passar o cursor. */
 a:hover {
-	text-decoration: underline;
+  text-decoration: underline;
 }
 
 /* Alinha os elementos da barra superior do painel. */
 .dashboard-topline {
-	display: flex;
-	align-items: center;
-	gap: 8px;
-	margin-bottom: 70px;
-	color: #64727a;
-	font-size: 0.85rem;
-	font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 70px;
+  color: #64727a;
+  font-size: 0.85rem;
+  font-weight: 700;
 }
 
 /* Indicador circular do status da área restrita. */
 .status-dot {
-	width: 9px;
-	height: 9px;
-	background: #49a676;
-	border-radius: 50%;
+  width: 9px;
+  height: 9px;
+  background: #49a676;
+  border-radius: 50%;
 }
 
 /* Posiciona e destaca o botão de logout na barra superior. */
 .button-logout {
-	width: auto;
-	margin-left: auto;
-	padding: 8px 14px;
-	color: #a34e43;
-	background: #fff2ef;
-	font-size: 0.84rem;
+  width: auto;
+  margin-left: auto;
+  padding: 8px 14px;
+  color: #a34e43;
+  background: #fff2ef;
+  font-size: 0.84rem;
 }
 
 /* Formatação do endereço de e-mail exibido no painel. */
 .user-email {
-	margin: 12px 0 32px;
-	color: #64727a;
+  margin: 12px 0 32px;
+  color: #64727a;
 }
 
 /* Caixa que apresenta o status da sessão autenticada. */
 .access-panel {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	padding: 18px;
-	background: #f1f7f4;
-	border-left: 4px solid #287c6b;
-	border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  background: #f1f7f4;
+  border-left: 4px solid #287c6b;
+  border-radius: 8px;
 }
 
 /* Remove margem extra do rótulo dentro do painel de status. */
 .access-panel .access-label {
-	margin: 0;
+  margin: 0;
 }
 
 /* Ajusta cartões e barra superior em telas estreitas. */
 @media (max-width: 480px) {
-	.auth-card,
-	.dashboard-card {
-		padding: 28px 22px;
-	}
+  .auth-card,
+  .dashboard-card {
+    padding: 28px 22px;
+  }
 
-	.dashboard-topline {
-		margin-bottom: 52px;
-	}
+  .dashboard-topline {
+    margin-bottom: 52px;
+  }
 }
