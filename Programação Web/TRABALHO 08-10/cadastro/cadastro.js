@@ -10,7 +10,7 @@ import {
   where,
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
-// Obtém o formulário de cadastro para tratar seu envio.
+// ! Obtém o formulário de cadastro para tratar seu envio.
 const cadastroForm = document.querySelector("#cadastro-form");
 
 cadastroForm.addEventListener("submit", async (event) => {
@@ -22,13 +22,13 @@ cadastroForm.addEventListener("submit", async (event) => {
   const senha = cadastroForm.senha.value;
 
   try {
-    // Consulta a coleção para detectar previamente um usuário com o mesmo e-mail.
+    //! Consulta a coleção para detectar um usuário com o mesmo e-mail.
     const usuariosRef = collection(db, "usuarios");
     const usuarioExistente = await getDocs(
       query(usuariosRef, where("email", "==", email)),
     );
 
-    // Interrompe o cadastro se o endereço já estiver registrado no Firestore.
+    //! Interrompe o cadastro se o endereço já estiver registrado no Firestore.
     if (!usuarioExistente.empty) {
       alert("Este e-mail já está cadastrado.");
       return;
